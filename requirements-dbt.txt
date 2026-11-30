@@ -1,0 +1,4 @@
+# dbt lives in its own virtual environment (see .devcontainer/setup.sh)
+dbt-core~=1.12.0
+dbt-duckdb~=1.11.0
+duckdb==1.5.1          # use the same DuckDB version in the Airflow environment
